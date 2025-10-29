@@ -1,0 +1,703 @@
+local:
+  database:
+    oracle:
+      main:
+        username: "iilerp"
+        host: "13.235.189.65"
+        port: "1521"
+        db: "main"      
+    postgres: 
+      mainpg:
+        username: "merp"
+        host: "13.235.189.65"
+        port: "5438"
+        db: "main"
+        sslmode: "disable"
+      imbuyreq:
+        username: "weberp"
+        host: "34.93.52.160" 
+        port: "5432"
+        db: "imbuyreq"
+        sslmode: "disable"
+      enqweberp:
+        username: "weberp"
+        host: "34.93.52.160" 
+        port: "5432"
+        db: "imbuyreq"
+        sslmode: "disable"
+      merpmainpgread:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "localhost"
+        port: "6432"
+        db: "merpmainpgread"
+        sslmode: "disable"
+      merpmainpgwrite:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "localhost"
+        port: "6432"
+        db: "merpmainpgwrite"
+        sslmode: "disable"
+  new-relic:
+    appname: "merp-go-service"
+  apis:
+    cmail:
+      domain: "http://dev-cnotify.indiamart.com/"
+      mail: "mail"
+      timeout: 5
+      BI-SOA-ERROR-MAILS:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-Panic_mails:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-CUSTOM-MAILS:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+    gchat:
+      domain: "https://chat.googleapis.com"
+      service: "/v1/spaces/"
+      timeout: 50
+    imutils:
+      domain: "http://users.imutils.com"
+      checkUser:
+        service: "/wservce/apps/Checkuser/"
+        timeout: 30
+      supplierRating:
+        service: "/wservce/users/SupplierRating/"
+        timeout: 30
+      productFilterCount:
+        service: "/wservce/products/productfiltercount/"
+        timeout: 30
+      otherDetail:
+        service: "/wservce/users/otherdetail/"
+        timeout: 30
+        token: "imobile@15061981"
+      vcardDisplay:
+        service: "/wservce/vcard/display/"
+        timeout: 30
+      pnsSetting:
+        service: "/wservce/users/pnssetting/"
+        timeout: 3
+      userProductsListing:
+        service: "/wservce/products/userproductslisting/"
+        timeout: 30
+    imdwh:
+      domain: "https://dev-imdwh.intermesh.net"
+      gettopbarsmry:
+        service: "/api/go/gettopbarsmry"
+        timeout: 10
+      customerSummary:
+        service: "/api/go/cust_wh_summary_api"
+        timeout: 3
+      prepPlus:
+        service: "/api/go/nsdprepplus"
+        timeout: 3
+      mcatLocationDtls:
+        service: "/api/go/mcatLocDtls"
+        timeout: 3
+      byrSupply:
+        service: "/api/go/byrsupplyapi"
+        timeout: 3
+      gl_mcats_prdts_dtls:
+        service: "/api/go/gl_mcats_prdts_dtls"
+        timeout: 3
+    cds:
+      domain: "http://cds.imutils.com"
+      buyleadDisplay:
+        service: "/wservce/buyleads/display/"
+        timeout: 3
+    leads:
+      domain: "http://leads.imutils.com"
+      questionTemplate:
+        service: "junk"
+        timeout: junk 
+      shortlisted:
+        service : "junk"
+        timeout: "junk"
+      transactionHistory:
+        service: "/wservce/buyleads/transactionhistory/"
+        timeout: 30
+    masterindia:
+      domain: "http://65.0.217.127:8080"
+      centralisedgst:
+        service: "/masterindia/v1/gst"
+        timeout: 30
+    rabbitmq:
+      domain: "http://13.235.189.65:8082/"
+      publish:
+        service: "rmq/publish"
+        timeout: 20
+    google:
+      domain: "https://maps.googleapis.com"
+      place:
+        service: "/maps/api/place/findplacefromtext/json"
+        timeout: 20
+    service:
+      domain: "http://stg-service.intermesh.net/"
+      assignalias:
+        service: "assignalias"
+        timeout: 9
+      updateService:
+        service: "user/update"
+        timeout: 3
+      pns:
+        service: "pns"
+        timeout: 10
+      details:
+        service: "details"
+        timeout: 10
+      verification:
+        service: "user/verification"
+        timeout: 10
+      useraddService:
+        service: "user/add"
+        timeout: 5
+  apm:
+    server_url: "http://imkibanaapm.intermesh.net:8200"
+    secret_token: ""
+    service_name: "merp-soa-go"
+    environment: "development"      
+dev:
+  database:
+    oracle:
+      main:
+        username: "iilerp"
+        host: "172.20.50.157"
+        port: "1521"
+        db: "main"
+    postgres:
+      mainpg:
+        username: "merp"
+        host: "172.20.20.86"
+        port: "5432"
+        db: "main"
+        sslmode: "disable"
+      approvalpg:
+        username: "bi"
+        host: "34.93.201.174"
+        port: "5432"
+        db: "mesh_glusr"
+        sslmode: "disable"
+      imbuyreq:
+        username: "merp"
+        host: "34.93.179.78"
+        port: "5432"
+        db: "imbuyreq"
+        sslmode: "disable"
+      enqweberp:
+        username: "weberp"
+        host: "34.93.52.160"
+        port: "5432"
+        db: "imbuyreq"
+        sslmode: "disable"
+      enq:
+        username: "enquiry"
+        host: "34.93.188.100"
+        port: "5416"
+        db: "enq"
+        sslmode: "disable"
+      csl_db:
+        username: "merp_usr"
+        host: "172.20.11.130"
+        port: "5432"
+        db: "csl_db"
+        sslmode: "disable"
+      merpmainpgread:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "172.20.50.59"
+        port: "6432"
+        db: "merpmainpgread"
+        sslmode: "disable"
+      merpmainpgwrite:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "172.20.50.59"
+        port: "6432"
+        db: "merpmainpgwrite"
+        sslmode: "disable"
+  new-relic:
+    appname: "merp-go-service"
+  apis:
+    cmail:
+      domain: "http://dev-cnotify.indiamart.com/"
+      mail: "mail"
+      timeout: 5
+      BI-SOA-ERROR-MAILS:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-Panic_mails:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-CUSTOM-MAILS:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+    gchat:
+      domain: "https://chat.googleapis.com"
+      service: "/v1/spaces/"
+      timeout: 50
+    imutils:
+      domain: "http://users.imutils.com"
+      suppVerifyLog:
+        service: "/wservce/users/supp_verify_log/"
+        timeout: 5
+      checkUser:
+        service: "/wservce/apps/Checkuser/"
+        timeout: 5
+      supplierRating:
+        service: "/wservce/users/SupplierRating/"
+        timeout: 5
+      productFilterCount:
+        service: "/wservce/products/productfiltercount/"
+        timeout: 5
+      otherDetail:
+        service: "/wservce/users/otherdetail/"
+        timeout: 5
+        token: "imobile@15061981"
+      userVerifiedDetail:
+        service: "/wservce/users/VerifiedDetail/"
+        timeout: 5
+      getgluserdata:
+        service: "/wservce/users/detail/"
+        timeout: 5
+      supplierVerifyLog:
+        service: "/wservce/users/supp_verify_log/"
+        timeout: 5
+      vcardDisplay:
+        service: "/wservce/vcard/display/"
+        timeout: 3
+      pnsSetting:
+        service: "/wservce/users/pnssetting/"
+        timeout: 3
+      pcClient:
+        service: "/wservce/im/PCCLIENT/"
+        timeout: 5
+      detail:
+        service: "/wservce/users/detail/"
+        timeout: 10
+      userProductsListing:
+        service: "/wservce/products/userlisting/"
+        timeout: 10
+      McatDetail:
+        service: "/wservce/im/McatDetail/"
+        timeout: 50
+    masterindia:
+      domain: "http://13.235.189.65:3001/"
+      centralisedgst:
+        service: "masterindia/v1/gst"
+        timeout: 5
+      realtimegst:
+        service: "realtimemasterindia/v1/gst"
+        timeout: 5
+      gst:
+        service : "gstdata/v1/gst"
+        timeout: 10
+    fraud:
+      domain: "http://dev-fraud.indiamart.com/"
+      list:
+        service: "list/"
+        timeout: 4
+    imdwh:
+      domain: "https://dev-imdwh.intermesh.net"
+      gettopbarsmry:
+        service: "/api/go/gettopbarsmry"
+        timeout: 4
+      prepPlus:
+        service: "/api/go/nsdprepplus"
+        timeout: 3
+      mcatLocationDtls:
+        service: "/api/go/mcatLocDtls"
+        timeout: 3
+      byrSupply:
+        service: "/api/go/byrsupplyapi"
+        timeout: 3
+      productMapping:
+        service: "/prd_mapping_api"
+        timeout: 3
+      gl_mcats_prdts_dtls:
+        service: "/api/go/gl_mcats_prdts_dtls"
+        timeout: 30
+    merp:
+      domain: "http://dev-merp.intermesh.net"
+      hotleadsdhl:
+        service : "/go/api/v1/hotleads/dhl"
+        timeout: 5
+      gethldata:
+        service: "/go/hotlead/v1/getdatahl"
+        timeout: 5
+      challanstatus:
+        service : "/index.php/Maturity/challanstatus"
+        timeout: 10
+      BuyLeadData:
+        service: "/index.php/User/BuyLeadData"
+        timeout: 10
+    leads:
+      domain: "http://stg-leads.imutils.com"
+      questionTemplate:
+        service: "/wservce/buyleads/question_template/"
+        timeout: 1
+      buyleadDisplay:
+        service: "/wservce/buyleads/display/"
+        timeout: 3
+      shortlisted:
+        service : "/wservce/buyleads/shortlisted/"
+        timeout: 10
+      transactionHistory:
+        service: "/wservce/buyleads/transactionhistory/"
+        timeout: 3
+      allocateCredit:
+        service: "/wservce/buyleads/creditallocation/"
+        timeout: 10
+      porforma:
+        service: "/wservce/buyleads/Porforma_NI_Option/"
+        timeout: 10
+    cds:
+      domain: "http://cds.imutils.com/"
+      buyleadDisplay:
+        service : "wservce/buyleads/display/"
+        timeout: 10
+    merpphp:
+      domain: "http://localhost:80/"
+      challanstatus:
+        service : "index.php/Maturity/challanstatus"
+        timeout: 10
+    service:
+      domain: "http://stg-service.intermesh.net/"
+      assignalias:
+        service: "assignalias"
+        timeout: 9
+      updateService:
+        service: "user/update"
+        timeout: 3
+      pns:
+        service: "pns"
+        timeout: 10
+      details:
+        service: "details"
+        timeout: 10
+      verification:
+        service: "user/verification"
+        timeout: 10
+      useraddService:
+        service: "user/add"
+        timeout: 5
+    unlink:
+      domain: "http://13.127.254.63/"
+      unlinkfolder:
+        service: "unlinking_folder.php"
+        timeout: 1
+    rabbitmq:
+      domain: "http://35.244.50.122:8088/"
+      publish:
+        service: "rmq/publish"
+        timeout: 10
+    mapi:
+      domain: "http://stg-login.indiamart.com"
+      loginurl:
+        service: "/user/empOTPVerification/"
+        timeout: 50
+    weberp:
+      domain: "http://emplogin.intermesh.net"
+      validatelogin:
+        service: "/api/Login"
+        timeout: 50
+    solr:
+      domain: "http://dev-merp.intermesh.net/"
+      SolrSearch:
+        service: "api/search/v1/company"
+        timeout: 1
+    imgutils:
+      domain: "http://dev-images.imutils.com/"
+      image_cassListing:
+        service: "image_cass/listing"
+        timeout: 10
+    login:
+      domain: "http://dev-login.indiamart.com/"
+      identity:
+        service: "user/identify"
+        timeout: 2
+    imdocs:
+      domain: "https://imdocs.s3.amazonaws.com/"
+    searchtools:
+      domain: "http://34.93.37.48:8983"
+      related_info:
+        service: "/tools/related_info"
+        timeout: 50
+    csms:
+      domain: "http://dev-cnotify.indiamart.com"
+      sms:
+        service: "/sms"
+        timeout: 2
+  apm:
+    server_url: "http://imkibanaapm.intermesh.net:8200"
+    secret_token: ""
+    service_name: "merp-soa-go"
+    environment: "development"
+# production-configurations
+prod:
+  database:
+    oracle:
+      main:
+        username: "iilerp"
+        host: "10.10.0.121"
+        port: "1521"
+        db: "main"
+    postgres:
+      mainpg:
+        username: "merp"
+        host: "prod-bi-main-pg-read.imbi.prod"
+        port: "5432"
+        db: "main"
+        sslmode: "disable"
+      approvalpg:
+        username: "bi"
+        host: "34.100.170.199"
+        port: "5432"
+        db: "approvalpg"
+        sslmode: "disable"
+      imbuyreq:
+        username: "merp"
+        host: "34.100.219.148" 
+        port: "5432"
+        db: "imbuyreq"
+        sslmode: "disable"
+      enqweberp:
+        username: "weberp"
+        host: "34.100.138.138" 
+        port: "5432"
+        db: "enq"
+        sslmode: "disable"
+      enq:
+        username: "enquiry"
+        host: "34.100.138.138" 
+        port: "5432"
+        db: "enq"
+        sslmode: "disable"
+      csl_db: 
+        username: "merp_usr"
+        host: "prod-csl-activity.cvrkuphn5vrl.ap-south-1.rds.amazonaws.com"
+        port: "5432"
+        db: "postgres"
+        sslmode: "disable"
+      merpmainpgread:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "bi-pgbouncer.imbi.prod"
+        port: "6432"
+        db: "merpmainpgread"
+        sslmode: "disable"
+      merpmainpgwrite:
+        username: "merppgbouncer"
+        password: "merp@pgbouncer2main"
+        host: "bi-pgbouncer.imbi.prod"
+        port: "6432"
+        db: "merpmainpgwrite"
+        sslmode: "disable"
+  new-relic:
+    appname: "merp-go-service"
+  apis:
+    cmail:
+      domain: "http://cmail.imutils.com/"
+      mail: "mail"
+      timeout: 5
+      BI-SOA-ERROR-MAILS:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-Panic_mails:
+        processId: "BI-SOA-ERROR"
+        templateId: "795"
+      BI-SOA-CUSTOM-MAILS:
+        processId: "BI-SOA-Miscellaneous"
+        templateId: "851"
+      BI-SOA-FINANCE-MAILS:
+        processId: "Weberp Finance"
+        templateId: "2148"
+    gchat:
+      domain: "https://chat.googleapis.com"
+      service: "/v1/spaces/"
+      timeout: 5
+    imutils:
+      domain: "http://users.imutils.com"
+      checkUser:
+        service: "/wservce/apps/Checkuser/"
+        timeout: 3
+      otherDetail:
+        service: "/wservce/users/otherdetail/"
+        timeout: 3
+        token: "imobile@15061981"
+      supplierRating:
+        service: "/wservce/users/SupplierRating/"
+        timeout: 3
+      productFilterCount:
+        service: "/wservce/products/productfiltercount/"
+        timeout: 3
+      userVerifiedDetail:
+        service: "/wservce/users/VerifiedDetail/"
+        timeout: 5
+      vcardDisplay:
+        service: "/wservce/vcard/display/"
+        timeout: 3
+      pnsSetting:
+        service: "/wservce/users/pnssetting/"
+        timeout: 3
+      pcClient:
+        service: "/wservce/im/PCCLIENT/"
+        timeout: 5
+      suppVerifyLog:
+        service: "/wservce/users/supp_verify_log/"
+        timeout: 1
+      detail:
+        service: "/wservce/users/detail/"
+        timeout: 10
+      buyleads:
+        service: "/wservce/buyleads/getcitymcat/"
+        token: "imobile@15061981"
+        timeout: 5
+      userProductsListing:
+        service: "/wservce/products/userproductslisting/"
+        timeout: 3
+      McatDetail:
+        service: "/wservce/im/McatDetail/"
+        timeout: 5
+    searchtools:
+      domain: "http://searchtools.intermesh.net:8983"
+      related_info:
+        service: "/tools/related_info"
+        timeout: 5
+    imdwh:
+      domain: "https://imdwh.intermesh.net"
+      gettopbarsmry:
+        service: "/api/go/gettopbarsmry"
+        timeout: 3
+      prepPlus:
+        service: "/api/go/nsdprepplus"
+        timeout: 1
+      mcatLocationDtls:
+        service: "/api/go/mcatLocDtls"
+        timeout: 3
+      byrSupply:
+        service: "/api/go/byrsupplyapi"
+        timeout: 1
+      productMapping:
+        service: "/api/go/prd_mapping_api"
+        timeout: 3
+      gl_mcats_prdts_dtls:
+        service: "/api/go/gl_mcats_prdts_dtls"
+        timeout: 3
+    merp:
+      domain: "http://merp.intermesh.net"
+      hotleadsdhl:
+        service : "/go/api/v1/hotleads/dhl"
+        timeout: 3
+      BuyLeadData:
+        service: "/index.php/User/BuyLeadData"
+        timeout: 3
+    fraud:
+      domain: "http://fraud.indiamart.com/"
+      list:
+        service: "list/"
+        timeout: 5
+    masterindia:
+      domain: "http://bi-utils.intermesh.net:8080/"
+      centralisedgst:
+        service: "masterindia/v1/gst"
+        timeout: 5
+      realtimegst:
+        service: "realtimemasterindia/v1/gst"
+        timeout: 10
+      gst:
+        service : "gstdata/v1/gst"
+        timeout: 3
+    leads:
+      domain: "http://leads.imutils.com"
+      questionTemplate:
+        service: "/wservce/buyleads/question_template/"
+        timeout: 1
+      shortlisted:
+        service : "/wservce/buyleads/shortlisted/"
+        timeout: 3
+      transactionHistory:
+        service: "/wservce/buyleads/transactionhistory/"
+        timeout: 3
+      porforma: 
+        service: "/wservce/buyleads/Porforma_NI_Option/" 
+        timeout: 10
+      allocateCredit:
+        service: "/wservce/buyleads/creditallocation/"
+        timeout: 10
+      updateProforma:
+        service: "/wservce/buyleads/updateProforma/"
+        timeout: 5
+      buyleads:
+        service: "/wservce/buyleads/getcitymcat/"
+        token: "imobile@15061981"
+        timeout: 5
+    mapi:
+      domain: "http://login.indiamart.com"
+      loginurl:
+        service: "/user/empOTPVerification/"
+        timeout: 5
+      identity:
+        service: "/user/identify"
+        timeout: 2
+    imdocs:
+      domain: "https://imdocs.s3.amazonaws.com/"
+    weberp:
+      domain: "http://emplogin.intermesh.net"
+      validatelogin:
+        service: "/api/Login"
+        timeout: 5
+    cds:
+      domain: "http://cds.imutils.com"
+      buyleadDisplay:
+        service: "/wservce/buyleads/display/"
+        timeout: 3
+    merpphp:
+      domain: "http://localhost:80/"
+      challanstatus:
+        service : "index.php/Maturity/challanstatus"
+        timeout: 10
+    service:
+      domain: "http://service.intermesh.net/"
+      assignalias: 
+        service: "assignalias"
+        timeout: 9
+      updateService: 
+        service: "user/update"
+        timeout: 3
+      details:
+        service: "details"
+        timeout: 10
+      verification:
+        service: "user/verification"
+        timeout: 10
+      pns:
+        service: "pns"
+        timeout: 10
+    unlink:
+      domain: "http://52.0.85.118/"
+      unlinkfolder: 
+        service: "unlinking_folder.php"   
+        timeout: 1  
+    rabbitmq:
+      domain: "http://65.0.217.127:8082/"
+      publish:
+        service: "rmq/publish"
+        timeout: 10
+    solr:
+      domain: "http://merp.intermesh.net/"
+      SolrSearch:
+        service: "api/search/v1/company"
+        timeout: 1
+    imgutils:
+      domain: "http://images.imutils.com/"
+      image_cassListing:
+        service: "image_cass/listing"
+        timeout: 10
+  apm:
+    server_url: "http://imkibanaapm.intermesh.net:8200"  
+    secret_token: ""                                      
+    service_name: "merp-soa-go"                           
+    environment: "production"

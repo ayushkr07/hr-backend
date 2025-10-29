@@ -1,0 +1,174 @@
+env:
+  database:
+    oracle:
+      main:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+    postgres: 
+      mainpg:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+        sslmode: "junk"
+      approvalpg:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+        sslmode: "junk"
+      imbuyreq:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+        sslmode: "junk"  
+      enqweberp:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+        sslmode: "junk"
+      mainpgwrite:
+        username: "junk"
+        host: "junk"
+        port: "junk"
+        db: "junk"
+        sslmode: "junk"
+  new-relic:
+    appname: "junk"
+  apis:
+    cmail:
+      domain: "junk"
+      mail: "junk"
+      timeout: "junk"
+      BI-SOA-FINANCE-MAILS:
+        processId: "junk"
+        templateId: "junk"
+      BI-SOA-ERROR-MAILS:
+        processId: "junk"
+        templateId: "junk"
+      BI-SOA-Panic_mails:
+        processId: "junk"
+        templateId: "junk"
+      BI-SOA-CUSTOM-MAILS:
+        processId: "junk"
+        templateId: "junk"
+    gchat:
+      domain: "junk"
+      service: "junk"
+      timeout: "junk"
+    imutils:
+      domain: "junk"
+      checkUser:
+        service: "junk"
+        timeout: junk
+      supplierRating:
+        service: "junk"
+        timeout: junk
+      productFilterCount:
+        service: "junk"
+        timeout: junk
+      userVerifiedDetail:
+        service: "junk"
+        timeout: junk
+      otherDetail:
+        service: "junk"
+        timeout: junk
+      vcardDisplay:
+        service: "junk"
+        timeout: junk
+      pnsSetting:
+        service: "junk"
+        timeout: "junk"
+      pcClient:
+        service: "junk"
+        timeout: junk
+      suppVerifyLog:
+        service: "junk"
+        timeout: junk
+      userProductsListing:
+        service: "junk"
+        timeout: junk   
+    masterindia:
+      domain: "junk"
+      centralisedgst:
+        service: "junk"
+        timeout: "junk"
+      realtimegst:
+        service: "junk"
+        timeout: "junk"
+      gst:
+        service : "junk"
+        timeout: "junk"
+    fraud:
+      domain: "junk"
+      list:
+        service: "junk"
+        timeout: "junk"
+    imdwh:
+      domain: "junk"
+      gettopbarsmry:
+        service: "junk"
+        timeout: junk
+      prepPlus:
+        service: "junk"
+        timeout: junk
+      mcatLocationDtls:
+        service: "junk"
+        timeout: junk
+      byrSupply:
+        service: "junk"
+        timeout: junk
+    leads:
+      domain: "junk"
+      questionTemplate:
+        service: "junk"
+        timeout: junk 
+      shortlisted:
+        service : "junk"
+        timeout: "junk"
+      transactionHistory:
+        service : "junk"
+        timeout: "junk"
+      updateProforma:
+        service:  "junk"
+        timeout: "junk"
+    cds:
+      domain: "junk"
+      buyleadDisplay:
+        service: "junk"
+        timeout: junk
+    merp:
+      domain: "junk"
+      challanstatus:
+        service : "junk"
+        timeout: "junk"
+      hotleadsdhl:
+        service : "junk"
+        timeout: "junk"
+    service:
+      domain: "junk"
+      assignalias: 
+        service: "junk"
+        timeout: junk
+      updateService: 
+        service: "junk"
+        timeout: junk 
+    unlink:
+      domain: "junk"
+      unlinkfolder: 
+        service: "junk"    
+        timeout: junk  
+    rabbitmq:
+      domain: "junk"
+      publish:
+        service: "junk"
+        timeout: junk
+  apm:
+    server_url: "junk"  # Elastic APM Server URL
+    secret_token: "junk"  # Secret token (if any)
+    service_name: "junk"  # Your service name
+    environment: "junk"

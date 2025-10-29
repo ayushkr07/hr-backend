@@ -1,0 +1,10 @@
+pkg/
+bin/
+.env
+secrets.yaml
+logs/
+go.work.sum
+go.work
+.vscode
+__debug_bin*
+OracleDockerFile

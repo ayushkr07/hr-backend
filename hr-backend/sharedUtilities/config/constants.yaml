@@ -1,0 +1,108 @@
+# local-configuration
+local:
+  db:
+    main:
+      maxopen: 1
+      maxidle: 1
+    mainpg:
+      maxopen: 1
+      maxidle: 1
+    csl_db:
+      maxopen: 1
+      maxidle: 1
+    approvalpg:
+      maxopen: 1
+      maxidle: 1
+    imbuyreq:
+      maxopen: 1
+      maxidle: 1    
+    enqweberp:
+      maxopen: 1
+      maxidle: 1  
+    enq:
+      maxopen: 1
+      maxidle: 1
+    merpmainpgread:
+      maxopen: 5
+      maxidle: 1
+    merpmainpgwrite:
+      maxopen: 5
+      maxidle: 1     
+  mailcategories:
+    errormail: "BI-SOA-ERROR-MAILS"
+    panicmail: "BI-SOA-Panic_mails"
+    custommail: "BI-SOA-CUSTOM-MAILS"
+  gchat:
+    process: "panic_alerts"
+# development-configuration
+dev:
+  db:
+    main:
+      maxopen: 1
+      maxidle: 1
+    mainpg:
+      maxopen: 1
+      maxidle: 1
+    csl_db:
+      maxopen: 1
+      maxidle: 1
+    approvalpg:
+      maxopen: 1
+      maxidle: 1
+    imbuyreq:
+      maxopen: 1
+      maxidle: 1 
+    enqweberp:
+      maxopen: 1
+      maxidle: 1   
+    enq:
+      maxopen: 1
+      maxidle: 1
+    merpmainpgread:
+      maxopen: 5
+      maxidle: 1
+    merpmainpgwrite:
+      maxopen: 5
+      maxidle: 1    
+  mailcategories:
+    errormail: "BI-SOA-ERROR-MAILS"
+    panicmail: "BI-SOA-Panic_mails"
+    custommail: "BI-SOA-CUSTOM-MAILS"
+  gchat:
+    process: "panic_alerts"
+# production-configuration
+prod:
+  db:
+    main:
+      maxopen: 1
+      maxidle: 1
+    mainpg:
+      maxopen: 10
+      maxidle: 3
+    csl_db:
+      maxopen: 1
+      maxidle: 1
+    approvalpg:
+      maxopen: 1
+      maxidle: 1
+    imbuyreq:
+      maxopen: 1
+      maxidle: 1
+    enqweberp:
+      maxopen: 1
+      maxidle: 1  
+    enq:
+      maxopen: 1
+      maxidle: 1
+    merpmainpgread:
+      maxopen: 5
+      maxidle: 1
+    merpmainpgwrite:
+      maxopen: 5
+      maxidle: 1      
+  mailcategories:
+    errormail: "BI-SOA-ERROR-MAILS"
+    panicmail: "BI-SOA-Panic_mails"
+    custommail: "BI-SOA-CUSTOM-MAILS"
+  gchat:
+    process: "panic_alerts"
